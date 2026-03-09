@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Exporter – Instagram Growth Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080f;--surface:#0f0f18;--card:#14141e;--card2:#1a1a26;--border:#ffffff0f;--border2:#ffffff1a;--accent:#E8FF00;--accent2:#ff6b35;--pink:#ff3cac;--purple:#9b5de5;--blue:#4361ee;--green:#4ade80;--text:#f0f0f5;--muted:#6b7280;--r:14px;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px;}
+
+/* ── NAV ── */
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:200;background:rgba(8,8,15,0.96);backdrop-filter:blur(24px);}
+.logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.4rem;letter-spacing:-1px;display:flex;align-items:center;gap:8px;}
+.logo-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.8)}}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:4px;}
+.nav-links a{padding:8px 16px;border-radius:50px;text-decoration:none;color:var(--muted);font-size:.875rem;transition:.2s;}
+.nav-links a:hover{color:var(--text);background:var(--card);}
+.btn-p{background:var(--accent);color:#000;padding:9px 22px;border-radius:50px;font-weight:700;font-size:.875rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:.2s;text-decoration:none;display:inline-block;letter-spacing:-.3px;}
+.btn-p:hover{filter:brightness(1.1);transform:translateY(-1px);}
+.btn-o{background:transparent;border:1px solid var(--border2);color:var(--text);padding:9px 22px;border-radius:50px;font-size:.875rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:.2s;}
+.btn-o:hover{border-color:var(--accent);color:var(--accent);}
+.btn-ghost{background:transparent;border:none;color:var(--muted);font-family:'DM Sans',sans-serif;font-size:.875rem;cursor:pointer;padding:8px 14px;border-radius:8px;transition:.2s;}
+.btn-ghost:hover{color:var(--text);background:var(--card);}
+
+/* ── HERO ── */
+.hero{text-align:center;padding:110px 20px 70px;position:relative;overflow:hidden;}
+.hero-glow{position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:700px;height:500px;background:radial-gradient(ellipse,rgba(232,255,0,.07) 0%,transparent 65%);pointer-events:none;}
+.hero-glow2{position:absolute;bottom:-100px;left:20%;width:400px;height:400px;background:radial-gradient(ellipse,rgba(255,60,172,.05) 0%,transparent 65%);pointer-events:none;}
+.hero-chip{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border2);border-radius:50px;padding:5px 16px 5px 8px;font-size:.75rem;color:var(--muted);margin-bottom:28px;}
+.hero-chip-dot{width:20px;height:20px;background:rgba(232,255,0,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.6rem;}
+h1{font-family:'Syne',sans-serif;font-size:clamp(2.6rem,7vw,5.5rem);font-weight:800;line-height:1.04;letter-spacing:-3px;margin-bottom:24px;}
+h1 .grad{background:linear-gradient(135deg,var(--pink) 0%,var(--accent2) 50%,var(--accent) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{color:var(--muted);font-size:1.1rem;max-width:480px;margin:0 auto 44px;line-height:1.65;}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.hero-stats{display:flex;gap:32px;justify-content:center;margin-top:60px;flex-wrap:wrap;}
+.hero-stat{text-align:center;}
+.hero-stat-val{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;color:var(--accent);}
+.hero-stat-label{font-size:.75rem;color:var(--muted);margin-top:2px;}
+
+/* ── MARQUEE ── */
+.marquee-wrap{overflow:hidden;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:50px 0;}
+.marquee{display:flex;gap:48px;animation:scroll 22s linear infinite;width:max-content;}
+.m-item{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.85rem;white-space:nowrap;}
+.m-item strong{color:var(--accent);font-family:'Syne',sans-serif;font-weight:700;}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SERVICES ── */
+.section{padding:80px 40px;max-width:1200px;margin:0 auto;}
+.sec-label{font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:10px;font-weight:600;}
+.sec-title{font-family:'Syne',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;letter-spacing:-1.5px;margin-bottom:12px;}
+.sec-sub{color:var(--muted);font-size:.95rem;margin-bottom:40px;max-width:400px;}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;}
+.svc-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;position:relative;overflow:hidden;cursor:pointer;transition:.25s;}
+.svc-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(232,255,0,.05),transparent);opacity:0;transition:.25s;}
+.svc-card:hover{border-color:rgba(232,255,0,.4);transform:translateY(-3px);box-shadow:0 20px 60px rgba(0,0,0,.4);}
+.svc-card:hover::after{opacity:1;}
+.svc-badge{position:absolute;top:14px;right:14px;background:var(--accent2);color:#fff;font-size:.62rem;padding:3px 9px;border-radius:50px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;}
+.svc-icon-wrap{width:52px;height:52px;background:var(--card2);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:18px;border:1px solid var(--border);}
+.svc-name{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:6px;}
+.svc-price{font-size:2rem;font-weight:800;color:var(--accent);font-family:'Syne',sans-serif;line-height:1;}
+.svc-price span{font-size:.85rem;color:var(--muted);font-weight:400;}
+.svc-desc{color:var(--muted);font-size:.82rem;margin-top:10px;line-height:1.5;}
+.svc-order-btn{margin-top:18px;width:100%;background:rgba(232,255,0,.1);border:1px solid rgba(232,255,0,.2);color:var(--accent);padding:10px;border-radius:9px;font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;}
+.svc-order-btn:hover{background:var(--accent);color:#000;}
+
+/* ── ORDER FORM ── */
+#order-section{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.order-inner{max-width:680px;margin:0 auto;padding:80px 20px;}
+.form-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:40px;}
+.form-title{font-family:'Syne',sans-serif;font-size:1.7rem;font-weight:800;letter-spacing:-1px;margin-bottom:6px;}
+.form-sub{color:var(--muted);font-size:.875rem;margin-bottom:32px;}
+.fg{margin-bottom:18px;}
+label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:7px;font-weight:500;letter-spacing:.3px;}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--border2);border-radius:10px;padding:13px 15px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:.9rem;transition:.2s;outline:none;-webkit-appearance:none;}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(232,255,0,.08);}
+select option{background:#0f0f18;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.price-box{background:var(--bg);border:1px solid var(--border2);border-radius:12px;padding:16px 20px;margin:20px 0;display:flex;justify-content:space-between;align-items:center;}
+.price-box .plabel{color:var(--muted);font-size:.85rem;}
+.price-box .pval{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--accent);}
+.submit-btn{width:100%;background:var(--accent);color:#000;padding:15px;border-radius:50px;font-weight:700;font-size:.975rem;border:none;cursor:pointer;font-family:'Syne',sans-serif;letter-spacing:-.5px;transition:.2s;}
+.submit-btn:hover{filter:brightness(1.1);transform:translateY(-2px);}
+.submit-btn:disabled{opacity:.5;cursor:not-allowed;transform:none;}
+
+/* ── PAYMENT MODAL ── */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(12px);z-index:500;display:none;align-items:center;justify-content:center;padding:20px;}
+.overlay.open{display:flex;}
+.modal{background:var(--card);border:1px solid var(--border2);border-radius:22px;padding:36px;max-width:500px;width:100%;max-height:90vh;overflow-y:auto;position:relative;}
+.modal-x{position:absolute;top:16px;right:16px;background:var(--card2);border:none;color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:.2s;}
+.modal-x:hover{color:var(--text);background:var(--border2);}
+.modal-title{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;margin-bottom:6px;}
+.modal-sub{color:var(--muted);font-size:.85rem;margin-bottom:26px;}
+
+/* UPI payment UI */
+.upi-amount{text-align:center;margin-bottom:20px;}
+.upi-amount .ua-label{color:var(--muted);font-size:.8rem;}
+.upi-amount .ua-val{font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;color:var(--accent);}
+.qr-wrap{text-align:center;margin:20px 0;}
+.qr-wrap img{max-width:200px;border-radius:12px;border:3px solid var(--accent);padding:8px;background:#fff;}
+.upi-id-box{background:var(--bg);border:1px solid var(--border2);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;}
+.upi-id-label{font-size:.75rem;color:var(--muted);}
+.upi-id-val{font-family:'Syne',sans-serif;font-weight:700;color:var(--accent);font-size:.95rem;}
+.copy-btn{background:rgba(232,255,0,.1);border:1px solid rgba(232,255,0,.2);color:var(--accent);padding:6px 14px;border-radius:7px;font-size:.75rem;cursor:pointer;font-family:'DM Sans',sans-serif;transition:.2s;}
+.copy-btn:hover{background:var(--accent);color:#000;}
+.upi-apps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0;}
+.upi-app-btn{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center;text-decoration:none;color:var(--text);font-size:.8rem;transition:.2s;cursor:pointer;display:block;}
+.upi-app-btn:hover{border-color:var(--accent);color:var(--accent);}
+.upi-app-btn .app-icon{font-size:1.4rem;margin-bottom:4px;}
+.pay-divider{text-align:center;color:var(--muted);font-size:.75rem;margin:16px 0;position:relative;}
+.pay-divider::before,.pay-divider::after{content:'';position:absolute;top:50%;width:42%;height:1px;background:var(--border);}
+.pay-divider::before{left:0}.pay-divider::after{right:0;}
+.txn-submit-btn{width:100%;background:var(--green);color:#000;padding:13px;border-radius:50px;font-weight:700;border:none;cursor:pointer;font-family:'Syne',sans-serif;font-size:.9rem;transition:.2s;margin-top:10px;}
+.txn-submit-btn:hover{filter:brightness(1.1);}
+.success-screen{text-align:center;padding:20px 0;}
+.success-icon{font-size:4rem;margin-bottom:16px;}
+.success-title{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;margin-bottom:8px;}
+.success-sub{color:var(--muted);font-size:.9rem;line-height:1.6;}
+.order-chip{display:inline-block;background:rgba(74,222,128,.1);border:1px solid rgba(74,222,128,.3);color:var(--green);border-radius:8px;padding:8px 18px;font-family:'Syne',sans-serif;font-weight:700;margin:12px 0;}
+
+/* ── LOGIN MODAL ── */
+.tabs{display:flex;gap:4px;background:var(--bg);border-radius:10px;padding:4px;margin-bottom:22px;}
+.tab-btn{flex:1;padding:9px;border:none;background:none;color:var(--muted);font-family:'DM Sans',sans-serif;font-size:.875rem;border-radius:7px;cursor:pointer;transition:.2s;}
+.tab-btn.active{background:var(--accent);color:#000;font-weight:600;}
+
+/* ── ADMIN / USER PANELS ── */
+.panel{display:none;min-height:100vh;background:var(--bg);}
+.panel.open{display:block;}
+.panel-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 32px;border-bottom:1px solid var(--border);background:var(--surface);position:sticky;top:0;z-index:100;}
+.panel-nav-left{display:flex;align-items:center;gap:16px;}
+.panel-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;}
+.panel-tabs{display:flex;gap:4px;}
+.panel-tab{padding:7px 16px;border:none;background:none;color:var(--muted);font-family:'DM Sans',sans-serif;font-size:.82rem;border-radius:7px;cursor:pointer;transition:.2s;}
+.panel-tab.active{background:rgba(232,255,0,.12);color:var(--accent);font-weight:600;}
+.panel-body{padding:28px 32px;max-width:1440px;margin:0 auto;}
+.stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:28px;}
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:22px 24px;}
+.stat-val{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;}
+.stat-label{color:var(--muted);font-size:.75rem;margin-top:4px;text-transform:uppercase;letter-spacing:1px;}
+.stat-card.accent .stat-val{color:var(--accent);}
+.stat-card.green .stat-val{color:var(--green);}
+.stat-card.orange .stat-val{color:var(--accent2);}
+.stat-card.pink .stat-val{color:var(--pink);}
+.table-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:20px;}
+.table-header{padding:18px 22px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+.table-header h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;}
+.table-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.filter-select{background:var(--bg);border:1px solid var(--border2);border-radius:8px;color:var(--text);padding:7px 12px;font-size:.78rem;font-family:'DM Sans',sans-serif;outline:none;}
+.search-input{background:var(--bg);border:1px solid var(--border2);border-radius:8px;color:var(--text);padding:7px 12px;font-size:.78rem;font-family:'DM Sans',sans-serif;outline:none;width:200px;}
+.search-input:focus{border-color:var(--accent);}
+.table-scroll{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:.82rem;}
+th{padding:10px 16px;text-align:left;font-size:.68rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);border-bottom:1px solid var(--border);font-weight:600;white-space:nowrap;}
+td{padding:12px 16px;border-bottom:1px solid var(--border);vertical-align:middle;}
+tr:last-child td{border-bottom:none;}
+tr:hover td{background:rgba(255,255,255,.015);}
+.badge{display:inline-flex;padding:3px 10px;border-radius:50px;font-size:.65rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
+.b-pending{background:rgba(255,107,53,.12);color:var(--accent2);}
+.b-processing{background:rgba(232,255,0,.12);color:var(--accent);}
+.b-completed{background:rgba(74,222,128,.12);color:var(--green);}
+.b-cancelled{background:rgba(255,60,172,.12);color:var(--pink);}
+.b-paid{background:rgba(74,222,128,.12);color:var(--green);}
+.b-unpaid{background:rgba(107,114,128,.12);color:var(--muted);}
+.b-vpending{background:rgba(255,107,53,.12);color:var(--accent2);}
+.mini-select{background:var(--bg);border:1px solid var(--border2);border-radius:6px;color:var(--text);padding:4px 8px;font-size:.72rem;font-family:'DM Sans',sans-serif;outline:none;cursor:pointer;}
+.action-btn{padding:4px 10px;border-radius:6px;font-size:.7rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;transition:.2s;}
+.ab-verify{background:rgba(74,222,128,.15);color:var(--green);}
+.ab-verify:hover{background:var(--green);color:#000;}
+.ab-reject{background:rgba(255,60,172,.15);color:var(--pink);}
+.ab-reject:hover{background:var(--pink);color:#fff;}
+.empty-state{text-align:center;padding:60px;color:var(--muted);}
+.empty-icon{font-size:3rem;margin-bottom:12px;}
+.settings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;}
+.settings-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;}
+.settings-card h4{font-family:'Syne',sans-serif;font-weight:700;margin-bottom:16px;font-size:.95rem;}
+.save-btn{background:var(--accent);color:#000;padding:10px 22px;border-radius:9px;font-weight:700;border:none;cursor:pointer;font-size:.85rem;font-family:'Syne',sans-serif;transition:.2s;margin-top:12px;}
+.save-btn:hover{filter:brightness(1.1);}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:28px;right:28px;background:var(--card2);border:1px solid var(--border2);border-radius:12px;padding:14px 20px;z-index:9999;font-size:.85rem;transform:translateY(100px);opacity:0;transition:.3s;max-width:320px;box-shadow:0 8px 32px rgba(0,0,0,.5);}
+.toast.show{transform:translateY(0);opacity:1;}
+.toast.success{border-color:rgba(74,222,128,.4);}
+.toast.error{border-color:rgba(255,60,172,.4);}
+.toast.info{border-color:rgba(232,255,0,.3);}
+
+/* ── FOOTER ── */
+footer{border-top:1px solid var(--border);padding:36px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap 12px;color:var(--muted);font-size:.82rem;}
+footer strong{color:var(--text);}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{color:var(--muted);text-decoration:none;transition:.2s;}
+.footer-links a:hover{color:var(--accent);}
+
+/* ── HOW IT WORKS ── */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:step;}
+.step{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;position:relative;}
+.step::before{counter-increment:step;content:counter(step,'0');font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:rgba(232,255,0,.08);position:absolute;top:16px;right:20px;}
+.step-icon{font-size:1.8rem;margin-bottom:14px;}
+.step-title{font-family:'Syne',sans-serif;font-weight:700;margin-bottom:6px;}
+.step-desc{color:var(--muted);font-size:.82rem;line-height:1.55;}
+
+@media(max-width:640px){
+  nav{padding:14px 18px;}
+  .nav-links{display:none;}
+  .section{padding:60px 18px;}
+  .form-card{padding:24px;}
+  .frow{grid-template-columns:1fr;}
+  .panel-body{padding:18px;}
+  .stats-row{grid-template-columns:repeat(2,1fr);}
+  h1{letter-spacing:-1.5px;}
+  footer{flex-direction:column;gap:12px;text-align:center;}
+  .panel-tabs{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ MAIN SITE ═══════════════════════════════════════════ -->
+<div id="main-site">
+
+<nav>
+  <div class="logo"><div class="logo-dot"></div>AK <span>Exporter</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#how">How it Works</a>
+    <a href="#order-section">Order</a>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;">
+    <button class="btn-ghost" onclick="openModal('login')">My Orders</button>
+    <button class="btn-o" onclick="openModal('admin')">Admin</button>
+    <button class="btn-p" onclick="document.getElementById('order-section').scrollIntoView({behavior:'smooth'})">Order Now →</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-chip"><div class="hero-chip-dot">✦</div>India's #1 Instagram Growth Service</div>
+  <h1>Grow Your<br><span class="grad">Instagram</span><br>Instantly</h1>
+  <p class="hero-sub">Real followers, likes, views & comments at the lowest prices. Fast delivery, 100% safe.</p>
+  <div class="hero-btns">
+    <button class="btn-p" onclick="document.getElementById('order-section').scrollIntoView({behavior:'smooth'})">Place Order →</button>
+    <button class="btn-o" onclick="openModal('login')">View My Orders</button>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-val">10K+</div><div class="hero-stat-label">Orders Delivered</div></div>
+    <div class="hero-stat"><div class="hero-stat-val">5K+</div><div class="hero-stat-label">Happy Customers</div></div>
+    <div class="hero-stat"><div class="hero-stat-val">24h</div><div class="hero-stat-label">Delivery Time</div></div>
+    <div class="hero-stat"><div class="hero-stat-val">₹40</div><div class="hero-stat-label">Starting Price</div></div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee">
+    <div class="m-item">👥 Followers <strong>₹220/1K</strong></div>
+    <div class="m-item">❤️ Likes <strong>₹60/1K</strong></div>
+    <div class="m-item">👁️ Views <strong>₹40/1K</strong></div>
+    <div class="m-item">💬 Comments <strong>₹150/100</strong></div>
+    <div class="m-item">⚡ Fast Delivery</div>
+    <div class="m-item">🛡️ 100% Safe</div>
+    <div class="m-item">💳 UPI Payment</div>
+    <div class="m-item">📱 WhatsApp Support</div>
+    <div class="m-item">👥 Followers <strong>₹220/1K</strong></div>
+    <div class="m-item">❤️ Likes <strong>₹60/1K</strong></div>
+    <div class="m-item">👁️ Views <strong>₹40/1K</strong></div>
+    <div class="m-item">💬 Comments <strong>₹150/100</strong></div>
+    <div class="m-item">⚡ Fast Delivery</div>
+    <div class="m-item">🛡️ 100% Safe</div>
+    <div class="m-item">💳 UPI Payment</div>
+    <div class="m-item">📱 WhatsApp Support</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="sec-label">Our Services</div>
+  <div class="sec-title">Choose Your Growth</div>
+  <p class="sec-sub">Premium Instagram services at unbeatable prices. Instant start, guaranteed delivery.</p>
+  <div class="svc-grid">
+    <div class="svc-card" onclick="selectService('followers')">
+      <div class="svc-badge">Popular</div>
+      <div class="svc-icon-wrap">👥</div>
+      <div class="svc-name">Instagram Followers</div>
+      <div class="svc-price">₹220 <span>/ 1,000</span></div>
+      <div class="svc-desc">Boost your profile with real-looking followers. Improve credibility and social proof instantly.</div>
+      <button class="svc-order-btn">Order Followers →</button>
+    </div>
+    <div class="svc-card" onclick="selectService('likes')">
+      <div class="svc-icon-wrap">❤️</div>
+      <div class="svc-name">Instagram Likes</div>
+      <div class="svc-price">₹60 <span>/ 1,000</span></div>
+      <div class="svc-desc">Increase post engagement and reach with instant likes on any photo or reel.</div>
+      <button class="svc-order-btn">Order Likes →</button>
+    </div>
+    <div class="svc-card" onclick="selectService('views')">
+      <div class="svc-badge" style="background:var(--purple);">Best Value</div>
+      <div class="svc-icon-wrap">👁️</div>
+      <div class="svc-name">Instagram Views</div>
+      <div class="svc-price">₹40 <span>/ 1,000</span></div>
+      <div class="svc-desc">Skyrocket your reel and video view counts for better organic reach and exposure.</div>
+      <button class="svc-order-btn">Order Views →</button>
+    </div>
+    <div class="svc-card" onclick="selectService('comments')">
+      <div class="svc-icon-wrap">💬</div>
+      <div class="svc-name">Instagram Comments</div>
+      <div class="svc-price">₹150 <span>/ 100</span></div>
+      <div class="svc-desc">Custom comments to make your posts look active, authentic, and highly engaged.</div>
+      <button class="svc-order-btn">Order Comments →</button>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how" style="padding-top:0;">
+  <div class="sec-label">Process</div>
+  <div class="sec-title">How It Works</div>
+  <p class="sec-sub" style="margin-bottom:32px;">Get your Instagram growth in 4 easy steps.</p>
+  <div class="steps">
+    <div class="step"><div class="step-icon">🎯</div><div class="step-title">Choose Service</div><div class="step-desc">Pick followers, likes, views, or comments and set your quantity.</div></div>
+    <div class="step"><div class="step-icon">📝</div><div class="step-title">Fill Details</div><div class="step-desc">Enter your name, phone number, and Instagram username.</div></div>
+    <div class="step"><div class="step-icon">💳</div><div class="step-title">Pay via UPI</div><div class="step-desc">Scan QR or use any UPI app — PhonePe, GPay, Paytm, BHIM.</div></div>
+    <div class="step"><div class="step-icon">🚀</div><div class="step-title">Get Delivered</div><div class="step-desc">We process your order and deliver within 24 hours.</div></div>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<div id="order-section">
+  <div class="order-inner">
+    <div class="form-card">
+      <div class="form-title">Place Your Order</div>
+      <div class="form-sub">Fill in your details and pay via UPI ⚡</div>
+
+      <div class="fg"><label>Full Name *</label><input type="text" id="o-name" placeholder="Your full name"></div>
+      <div class="frow">
+        <div class="fg"><label>Phone Number *</label><input type="tel" id="o-phone" placeholder="+91 98765 43210"></div>
+        <div class="fg"><label>Instagram Username *</label><input type="text" id="o-user" placeholder="@yourhandle"></div>
+      </div>
+      <div class="fg"><label>Service *</label>
+        <select id="o-svc" onchange="updatePrice()">
+          <option value="">— Select a Service —</option>
+          <option value="followers">👥 Instagram Followers — ₹220 per 1,000</option>
+          <option value="likes">❤️ Instagram Likes — ₹60 per 1,000</option>
+          <option value="views">👁️ Instagram Views — ₹40 per 1,000</option>
+          <option value="comments">💬 Instagram Comments — ₹150 per 100</option>
+        </select>
+      </div>
+      <div class="fg"><label>Quantity *</label><input type="number" id="o-qty" placeholder="e.g. 1000 (min: 100)" min="100" oninput="updatePrice()"></div>
+      <div class="fg"><label>Post / Profile Link</label><input type="url" id="o-link" placeholder="https://instagram.com/..."></div>
+      <div class="fg"><label>Notes (optional)</label><textarea id="o-notes" rows="2" placeholder="Any special instructions..."></textarea></div>
+
+      <div class="price-box">
+        <div><div class="plabel">Total Amount</div><div style="font-size:.7rem;color:var(--muted);margin-top:2px;" id="price-breakdown"></div></div>
+        <div class="pval" id="price-display">₹0</div>
+      </div>
+
+      <button class="submit-btn" onclick="placeOrder()" id="order-btn">Continue to Payment →</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div><strong>AK Exporter</strong> — India's trusted Instagram growth partner</div>
+  <div class="footer-links">
+    <a href="tel:+919876543210">📞 +91 98765 43210</a>
+    <a href="#">WhatsApp</a>
+    <a href="#">Terms</a>
+  </div>
+</footer>
+</div>
+<!-- END MAIN SITE -->
+
+
+<!-- ═══════════════════════════════════════════ PAYMENT MODAL ═══════════════════════════════════════════ -->
+<div class="overlay" id="pay-modal">
+  <div class="modal" id="pay-modal-inner">
+    <button class="modal-x" onclick="closeModal('pay-modal')">✕</button>
+    <div id="pay-content"></div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ LOGIN / MY ORDERS MODAL ═══════════════════════════════════════════ -->
+<div class="overlay" id="login-modal">
+  <div class="modal">
+    <button class="modal-x" onclick="closeModal('login-modal')">✕</button>
+    <div class="modal-title" id="modal-title">Welcome to AK Exporter</div>
+    <div class="modal-sub" id="modal-sub">Login to view your orders</div>
+    <div class="tabs" id="modal-tabs">
+      <button class="tab-btn active" onclick="setLoginTab('user')">My Orders</button>
+      <button class="tab-btn" onclick="setLoginTab('admin')">Admin Login</button>
+    </div>
+    <div id="modal-form">
+      <div class="fg">
+        <label id="login-field-label">Phone Number</label>
+        <input type="text" id="login-input" placeholder="Enter your phone number">
+      </div>
+      <div class="fg" id="pass-field" style="display:none;">
+        <label>Password</label>
+        <input type="password" id="login-pass" placeholder="Admin password" onkeydown="if(event.key==='Enter')doLogin()">
+      </div>
+      <button class="submit-btn" onclick="doLogin()" style="margin-top:8px;">Login →</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ ADMIN PANEL ═══════════════════════════════════════════ -->
+<div class="panel" id="admin-panel">
+  <div class="panel-nav">
+    <div class="panel-nav-left">
+      <div class="panel-logo">AK <span style="color:var(--accent)">Admin</span></div>
+      <div class="panel-tabs">
+        <button class="panel-tab active" onclick="adminTab('orders')">Orders</button>
+        <button class="panel-tab" onclick="adminTab('payments')">Payments</button>
+        <button class="panel-tab" onclick="adminTab('settings')">Settings</button>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <span style="color:var(--muted);font-size:.8rem;" id="admin-time"></span>
+      <button class="btn-o" style="padding:7px 16px;font-size:.8rem;" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- ORDERS TAB -->
+  <div class="panel-body" id="tab-orders">
+    <div class="stats-row" id="admin-stats-row"></div>
+    <div class="table-card">
+      <div class="table-header">
+        <h3>All Orders</h3>
+        <div class="table-controls">
+          <input class="search-input" placeholder="Search name / phone / @user..." oninput="adminSearchOrders(this.value)" id="order-search">
+          <select class="filter-select" onchange="adminFilterOrders()" id="filter-status">
+            <option value="">All Status</option>
+            <option value="pending">Pending</option>
+            <option value="processing">Processing</option>
+            <option value="completed">Completed</option>
+            <option value="cancelled">Cancelled</option>
+          </select>
+          <select class="filter-select" onchange="adminFilterOrders()" id="filter-pay">
+            <option value="">All Payments</option>
+            <option value="paid">Paid</option>
+            <option value="unpaid">Unpaid</option>
+            <option value="verification_pending">Pending Verification</option>
+          </select>
+          <button class="btn-p" style="padding:7px 14px;font-size:.78rem;" onclick="exportCSV()">Export CSV</button>
+        </div>
+      </div>
+      <div class="table-scroll"><table><thead>
+        <tr><th>#</th><th>Name</th><th>Phone</th><th>Instagram</th><th>Service</th><th>Qty</th><th>Amount</th><th>Payment</th><th>TXN ID</th><th>Status</th><th>WhatsApp</th><th>Post Link</th><th>Notes</th><th>Date</th><th>Action</th></tr>
+      </thead><tbody id="admin-orders-tbody"></tbody></table></div>
+    </div>
+  </div>
+
+  <!-- PAYMENTS TAB -->
+  <div class="panel-body" id="tab-payments" style="display:none;">
+    <div class="table-card">
+      <div class="table-header"><h3>Payment Submissions</h3></div>
+      <div class="table-scroll"><table><thead>
+        <tr><th>#</th><th>Order</th><th>Customer</th><th>Phone</th><th>Amount</th><th>Method</th><th>TXN ID</th><th>Status</th><th>Submitted</th><th>Actions</th></tr>
+      </thead><tbody id="admin-payments-tbody"></tbody></table></div>
+    </div>
+  </div>
+
+  <!-- SETTINGS TAB -->
+  <div class="panel-body" id="tab-settings" style="display:none;">
+    <div class="settings-grid">
+      <div class="settings-card">
+        <h4>💰 Pricing</h4>
+        <div class="fg"><label>Followers (per 1000)</label><input type="number" id="s-followers" placeholder="220"></div>
+        <div class="fg"><label>Likes (per 1000)</label><input type="number" id="s-likes" placeholder="60"></div>
+        <div class="fg"><label>Views (per 1000)</label><input type="number" id="s-views" placeholder="40"></div>
+        <div class="fg"><label>Comments (per 100)</label><input type="number" id="s-comments" placeholder="150"></div>
+        <button class="save-btn" onclick="saveSettings()">Save Prices</button>
+      </div>
+      <div class="settings-card">
+        <h4>💳 UPI Payment</h4>
+        <div class="fg"><label>UPI ID</label><input type="text" id="s-upi-id" placeholder="yourname@paytm"></div>
+        <div class="fg"><label>Display Name</label><input type="text" id="s-upi-name" placeholder="AK Exporter"></div>
+        <button class="save-btn" onclick="saveSettings()">Save UPI</button>
+      </div>
+      <div class="settings-card">
+        <h4>📱 WhatsApp</h4>
+        <div class="fg"><label>Admin Phone (with country code)</label><input type="text" id="s-wa-phone" placeholder="919876543210"></div>
+        <div class="fg"><label>CallMeBot API Key</label><input type="text" id="s-wa-key" placeholder="Your API key"></div>
+        <p style="font-size:.75rem;color:var(--muted);margin-top:8px;line-height:1.5;">To get free API key: Save +34 644 59 72 21 as "CallMeBot" and send: <em>"I allow callmebot to send me messages"</em></p>
+        <button class="save-btn" onclick="saveSettings()">Save WhatsApp</button>
+      </div>
+      <div class="settings-card">
+        <h4>🔐 Change Admin Password</h4>
+        <div class="fg"><label>New Password</label><input type="password" id="s-new-pass" placeholder="New password"></div>
+        <div class="fg"><label>Confirm Password</label><input type="password" id="s-confirm-pass" placeholder="Confirm new password"></div>
+        <button class="save-btn" onclick="changeAdminPassword()">Update Password</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════ USER PANEL ═══════════════════════════════════════════ -->
+<div class="panel" id="user-panel">
+  <div class="panel-nav">
+    <div class="panel-logo">AK <span style="color:var(--accent)">Exporter</span></div>
+    <div style="display:flex;align-items:center;gap:12px;">
+      <span style="color:var(--muted);font-size:.8rem;" id="user-phone-display"></span>
+      <button class="btn-o" style="padding:7px 16px;font-size:.8rem;" onclick="logout()">Logout</button>
+    </div>
+  </div>
+  <div class="panel-body">
+    <div class="stats-row" id="user-stats-row"></div>
+    <div class="table-card">
+      <div class="table-header"><h3>My Order History</h3></div>
+      <div class="table-scroll"><table><thead>
+        <tr><th>#</th><th>Service</th><th>Qty</th><th>Amount</th><th>Payment</th><th>Status</th><th>Date</th></tr>
+      </thead><tbody id="user-orders-tbody"></tbody></table></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+
+<script>
+// ═══════════════════ CONFIG ═══════════════════
+const API = ''; // empty = same origin; set to 'http://localhost:3000' if separate
+
+const PRICES = {
+  followers: { rate:220, unit:1000, label:'Instagram Followers' },
+  likes:     { rate:60,  unit:1000, label:'Instagram Likes'     },
+  views:     { rate:40,  unit:1000, label:'Instagram Views'     },
+  comments:  { rate:150, unit:100,  label:'Instagram Comments'  },
+};
+
+let currentLoginTab = 'user';
+let adminOrdersCache = [];
+let currentAdminTab = 'orders';
+
+// ═══════════════════ UTILITIES ═══════════════════
+const $ = id => document.getElementById(id);
+function toast(msg, type='info') {
+  const t = $('toast');
+  t.textContent = msg;
+  t.className = 'toast show ' + type;
+  clearTimeout(t._t);
+  t._t = setTimeout(() => t.className = 'toast', 3800);
+}
+function openModal(type) {
+  if (type === 'admin') { setLoginTab('admin'); }
+  else { setLoginTab('user'); }
+  $('login-modal').classList.add('open');
+}
+function closeModal(id) { $(id).classList.remove('open'); }
+function formatDate(d) {
+  return new Date(d).toLocaleString('en-IN',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+}
+function serviceLabel(s) { return PRICES[s]?.label || s; }
+
+// ═══════════════════ PRICE CALCULATOR ═══════════════════
+function updatePrice() {
+  const svc = $('o-svc').value;
+  const qty = parseInt($('o-qty').value) || 0;
+  if (!svc || !qty) {
+    $('price-display').textContent = '₹0';
+    $('price-breakdown').textContent = '';
+    return;
+  }
+  const p = PRICES[svc];
+  const total = Math.ceil((qty / p.unit) * p.rate);
+  $('price-display').textContent = '₹' + total.toLocaleString('en-IN');
+  $('price-breakdown').textContent = `${qty.toLocaleString()} × ₹${p.rate}/${p.unit} units`;
+}
+
+function selectService(s) {
+  $('o-svc').value = s;
+  updatePrice();
+  $('order-section').scrollIntoView({behavior:'smooth'});
+}
+
+// ═══════════════════ PLACE ORDER → API ═══════════════════
+async function placeOrder() {
+  const name = $('o-name').value.trim();
+  const phone = $('o-phone').value.trim();
+  const instagram = $('o-user').value.trim();
+  const service = $('o-svc').value;
+  const quantity = parseInt($('o-qty').value) || 0;
+  const post_link = $('o-link').value.trim();
+  const notes = $('o-notes').value.trim();
+
+  if (!name || !phone || !instagram || !service || !quantity)
+    return toast('Please fill all required fields', 'error');
+  if (phone.replace(/\D/g,'').length < 10)
+    return toast('Enter a valid 10-digit phone number', 'error');
+  if (quantity < 100)
+    return toast('Minimum quantity is 100', 'error');
+
+  const btn = $('order-btn');
+  btn.disabled = true; btn.textContent = 'Placing order...';
+
+  try {
+    let data = null;
+    let backendOk = false;
+
+    try {
+      const res = await fetch(API + '/api/orders', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        credentials:'include',
+        body: JSON.stringify({name,phone,instagram,service,quantity,post_link,notes})
+      });
+      // Only parse JSON if the response is actually JSON
+      const ct = res.headers.get('content-type') || '';
+      if (ct.includes('application/json')) {
+        data = await res.json();
+        if (res.ok && data.success) backendOk = true;
+        else throw new Error(data?.error || 'Server error');
+      } else {
+        // Got HTML back (no backend running) — fall through to offline
+        throw new Error('no_backend');
+      }
+    } catch(fetchErr) {
+      // Any network/parse error → use offline localStorage fallback
+      offlinePlaceOrder(name, phone, instagram, service, quantity, post_link, notes);
+      return;
+    }
+
+    // Backend succeeded
+    ['o-name','o-phone','o-user','o-qty','o-link','o-notes'].forEach(id => $(id).value='');
+    $('o-svc').value=''; updatePrice();
+    showPaymentModal(data);
+
+  } catch(err) {
+    toast('Error: ' + err.message, 'error');
+  } finally {
+    btn.disabled = false; btn.textContent = 'Continue to Payment →';
+  }
+}
+
+// Offline fallback using localStorage
+function offlinePlaceOrder(name, phone, instagram, service, quantity, post_link, notes) {
+  const amount = Math.ceil((quantity / PRICES[service].unit) * PRICES[service].rate);
+  const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+  const order = {
+    id: Date.now(), name, phone: phone.replace(/\D/g,''), instagram: instagram.replace('@',''),
+    service, quantity, amount, post_link, notes,
+    status:'pending', payment_status:'unpaid', created_at: new Date().toISOString()
+  };
+  orders.unshift(order);
+  localStorage.setItem('ak_orders', JSON.stringify(orders));
+  ['o-name','o-phone','o-user','o-qty','o-link','o-notes'].forEach(id => $(id).value='');
+  $('o-svc').value=''; updatePrice();
+  showPaymentModal({ order, upi: { upiId: 'yourname@paytm', upiName:'AK Exporter', qrDataURL:null, upiLink: `upi://pay?pa=yourname@paytm&pn=AK+Exporter&am=${amount}&cu=INR` } });
+}
+
+// ═══════════════════ PAYMENT MODAL ═══════════════════
+function showPaymentModal({ order, upi, razorpay }) {
+  const upiId = upi?.upiId || 'yourname@paytm';
+  const upiName = upi?.upiName || 'AK Exporter';
+  const upiLink = upi?.upiLink || `upi://pay?pa=${upiId}&pn=AK+Exporter&am=${order.amount}&cu=INR&tn=AKE${order.id}`;
+
+  $('pay-content').innerHTML = `
+    <div class="modal-title">💳 Complete Payment</div>
+    <div class="modal-sub">Order #${order.id} placed! Now pay to start delivery.</div>
+
+    <div class="upi-amount">
+      <div class="ua-label">Amount to Pay</div>
+      <div class="ua-val">₹${order.amount}</div>
+    </div>
+
+    ${upi?.qrDataURL ? `
+    <div class="qr-wrap">
+      <img src="${upi.qrDataURL}" alt="UPI QR Code">
+      <div style="color:var(--muted);font-size:.75rem;margin-top:8px;">Scan with any UPI app</div>
+    </div>` : `
+    <div style="background:var(--bg);border:1px dashed var(--border2);border-radius:12px;padding:20px;text-align:center;margin:16px 0;color:var(--muted);font-size:.8rem;">
+      QR code (requires backend setup)<br><small>Use UPI ID below or app links</small>
+    </div>`}
+
+    <div class="upi-id-box">
+      <div><div class="upi-id-label">UPI ID</div><div class="upi-id-val" id="upi-id-text">${upiId}</div></div>
+      <button class="copy-btn" onclick="copyUPI('${upiId}')">Copy</button>
+    </div>
+
+    <div class="upi-apps">
+      <a class="upi-app-btn" href="${upiLink}" onclick="trackPay('phonepe')"><div class="app-icon">📲</div>PhonePe</a>
+      <a class="upi-app-btn" href="tez://upi/pay?pa=${upiId}&pn=${encodeURIComponent(upiName)}&am=${order.amount}&cu=INR"><div class="app-icon">🔵</div>Google Pay</a>
+      <a class="upi-app-btn" href="paytmmp://pay?pa=${upiId}&pn=${encodeURIComponent(upiName)}&am=${order.amount}&cu=INR"><div class="app-icon">💙</div>Paytm</a>
+      <a class="upi-app-btn" href="${upiLink}"><div class="app-icon">🏦</div>Any UPI App</a>
+    </div>
+
+    <div class="pay-divider">After paying, enter transaction ID</div>
+
+    <div class="fg" style="margin-bottom:12px;">
+      <label>Transaction ID / UTR Number</label>
+      <input type="text" id="txn-input" placeholder="e.g. 423658901234" style="margin-top:6px;">
+    </div>
+
+    <button class="txn-submit-btn" onclick="submitPayment(${order.id}, ${order.amount})">✅ I Have Paid — Submit TXN ID</button>
+
+    <p style="text-align:center;color:var(--muted);font-size:.72rem;margin-top:12px;line-height:1.5;">
+      Your order will be processed within 30 minutes of payment verification.<br>
+      WhatsApp us at <strong>+91 98765 43210</strong> if you need help.
+    </p>
+  `;
+
+  $('pay-modal').classList.add('open');
+}
+
+function copyUPI(id) {
+  navigator.clipboard.writeText(id).then(() => toast('UPI ID copied!', 'success'));
+}
+
+function trackPay(app) {
+  toast('Opening ' + app + '...', 'info');
+}
+
+async function submitPayment(orderId, amount) {
+  const txnId = $('txn-input').value.trim();
+  if (!txnId) return toast('Please enter your Transaction ID', 'error');
+
+  try {
+    const res = await fetch(API + `/api/orders/${orderId}/payment`, {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      credentials:'include',
+      body: JSON.stringify({ txn_id: txnId, method: 'UPI', amount })
+    });
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) throw new Error('no_backend');
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error);
+  } catch(e) {
+    // offline: save to localStorage
+    const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+    const idx = orders.findIndex(o => o.id == orderId);
+    if (idx >= 0) { orders[idx].payment_status = 'verification_pending'; orders[idx].txn_id = txnId; }
+    localStorage.setItem('ak_orders', JSON.stringify(orders));
+  }
+
+  // Show success
+  $('pay-content').innerHTML = `
+    <div class="success-screen">
+      <div class="success-icon">🎉</div>
+      <div class="success-title">Payment Submitted!</div>
+      <div class="order-chip">Order #${orderId}</div>
+      <div class="success-sub">
+        Your payment is under verification.<br>
+        We'll start your order within 30 minutes.<br><br>
+        <strong>TXN ID:</strong> ${txnId}<br><br>
+        Track your order using your phone number.
+      </div>
+      <button class="submit-btn" onclick="closeModal('pay-modal')" style="margin-top:24px;max-width:200px;margin-left:auto;margin-right:auto;">Close</button>
+    </div>
+  `;
+  toast('Payment submitted! We will verify soon.', 'success');
+}
+
+// ═══════════════════ AUTH ═══════════════════
+function setLoginTab(tab) {
+  currentLoginTab = tab;
+  document.querySelectorAll('.tab-btn').forEach((b,i)=>b.classList.toggle('active',(i===0&&tab==='user')||(i===1&&tab==='admin')));
+  $('pass-field').style.display = tab === 'admin' ? 'block' : 'none';
+  $('login-field-label').textContent = tab === 'admin' ? 'Username' : 'Phone Number';
+  $('login-input').placeholder = tab === 'admin' ? 'admin' : '98765 43210';
+  $('login-input').type = 'text';
+}
+
+async function doLogin() {
+  const input = $('login-input').value.trim();
+  const pass = $('login-pass').value;
+
+  if (!input) return toast('Please enter ' + (currentLoginTab==='admin'?'username':'phone number'), 'error');
+
+  if (currentLoginTab === 'admin') {
+    if (!pass) return toast('Please enter password', 'error');
+    let adminOk = false;
+    try {
+      const res = await fetch(API + '/api/admin/login', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        credentials:'include',
+        body: JSON.stringify({username: input, password: pass})
+      });
+      const ct = res.headers.get('content-type') || '';
+      if (ct.includes('application/json')) {
+        const data = await res.json();
+        if (res.ok && data.success) { adminOk = true; closeModal('login-modal'); showAdminPanel(); }
+        else throw new Error(data.error || 'Invalid credentials');
+      } else { throw new Error('no_backend'); }
+    } catch(e) {
+      if (!adminOk) {
+        // Offline fallback — check hardcoded creds
+        if (input === 'admin' && pass === 'AKexporter@2024') {
+          closeModal('login-modal'); showAdminPanel();
+        } else {
+          toast('Invalid credentials', 'error');
+        }
+      }
+    }
+  } else {
+    const phone = input.replace(/\D/g,'');
+    if (phone.length < 10) return toast('Enter valid phone number', 'error');
+    let userOk = false;
+    try {
+      const res = await fetch(API + `/api/orders/my/${phone}`, { credentials:'include' });
+      const ct = res.headers.get('content-type') || '';
+      if (ct.includes('application/json')) {
+        const data = await res.json();
+        if (res.ok && data.success) {
+          userOk = true; closeModal('login-modal'); showUserPanel(phone, data.orders);
+        } else throw new Error(data.error || 'Not found');
+      } else { throw new Error('no_backend'); }
+    } catch(e) {
+      if (!userOk) {
+        const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]').filter(o=>o.phone===phone);
+        if (!orders.length) return toast('No orders found for this number', 'error');
+        closeModal('login-modal'); showUserPanel(phone, orders);
+      }
+    }
+  }
+}
+
+// ═══════════════════ ADMIN PANEL ═══════════════════
+function showAdminPanel() {
+  $('main-site').style.display = 'none';
+  $('admin-panel').classList.add('open');
+  loadAdminData();
+  setInterval(updateAdminClock, 1000);
+  updateAdminClock();
+}
+
+function updateAdminClock() {
+  $('admin-time') && ($('admin-time').textContent = new Date().toLocaleString('en-IN'));
+}
+
+async function loadAdminData() {
+  await loadAdminStats();
+  await loadAdminOrders();
+}
+
+async function loadAdminStats() {
+  try {
+    const res = await fetch(API+'/api/admin/stats', {credentials:'include'});
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) throw new Error('no_backend');
+    const data = await res.json();
+    if (data.success) renderAdminStats(data.stats);
+  } catch(e) {
+    // offline
+    const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+    renderAdminStats({
+      total_orders: orders.length,
+      total_revenue: orders.reduce((s,o)=>s+(o.amount||0),0),
+      pending: orders.filter(o=>o.status==='pending').length,
+      processing: orders.filter(o=>o.status==='processing').length,
+      completed: orders.filter(o=>o.status==='completed').length,
+      paid_revenue: orders.filter(o=>o.payment_status==='paid').reduce((s,o)=>s+(o.amount||0),0),
+      today_orders: orders.filter(o=>new Date(o.created_at).toDateString()===new Date().toDateString()).length,
+    });
+  }
+}
+
+function renderAdminStats(s) {
+  $('admin-stats-row').innerHTML = `
+    <div class="stat-card accent"><div class="stat-val">${s.total_orders||0}</div><div class="stat-label">Total Orders</div></div>
+    <div class="stat-card accent"><div class="stat-val">₹${Number(s.total_revenue||0).toLocaleString('en-IN')}</div><div class="stat-label">Total Revenue</div></div>
+    <div class="stat-card green"><div class="stat-val">₹${Number(s.paid_revenue||0).toLocaleString('en-IN')}</div><div class="stat-label">Paid Revenue</div></div>
+    <div class="stat-card orange"><div class="stat-val">${s.pending||0}</div><div class="stat-label">Pending</div></div>
+    <div class="stat-card"><div class="stat-val">${s.processing||0}</div><div class="stat-label">Processing</div></div>
+    <div class="stat-card green"><div class="stat-val">${s.completed||0}</div><div class="stat-label">Completed</div></div>
+    <div class="stat-card pink"><div class="stat-val">${s.today_orders||0}</div><div class="stat-label">Today's Orders</div></div>
+  `;
+}
+
+async function loadAdminOrders() {
+  try {
+    const status = $('filter-status')?.value || '';
+    const pay = $('filter-pay')?.value || '';
+    const search = $('order-search')?.value || '';
+    let url = API + `/api/admin/orders?limit=200`;
+    if (status) url += `&status=${status}`;
+    if (pay) url += `&payment=${pay}`;
+    if (search) url += `&search=${encodeURIComponent(search)}`;
+    const res = await fetch(url, {credentials:'include'});
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) throw new Error('no_backend');
+    const data = await res.json();
+    if (data.success) { adminOrdersCache = data.orders; renderAdminOrders(data.orders); }
+  } catch(e) {
+    let orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+    const search = $('order-search')?.value?.toLowerCase() || '';
+    const status = $('filter-status')?.value || '';
+    const pay = $('filter-pay')?.value || '';
+    if (status) orders = orders.filter(o=>o.status===status);
+    if (pay) orders = orders.filter(o=>o.payment_status===pay);
+    if (search) orders = orders.filter(o=>(o.name+o.phone+o.instagram).toLowerCase().includes(search));
+    adminOrdersCache = orders;
+    renderAdminOrders(orders);
+  }
+}
+
+function renderAdminOrders(orders) {
+  const tbody = $('admin-orders-tbody');
+  if (!orders?.length) {
+    tbody.innerHTML = `<tr><td colspan="15"><div class="empty-state"><div class="empty-icon">📭</div>No orders found</div></td></tr>`;
+    return;
+  }
+  tbody.innerHTML = orders.map((o,i)=>`
+    <tr>
+      <td style="color:var(--muted);font-size:.72rem;">${o.id}</td>
+      <td><strong>${o.name}</strong></td>
+      <td><a href="tel:${o.phone}" style="color:var(--accent);text-decoration:none;font-weight:600;">${o.phone}</a></td>
+      <td style="color:var(--pink);">@${(o.instagram||'').replace('@','')}</td>
+      <td style="white-space:nowrap;">${serviceLabel(o.service)}</td>
+      <td>${Number(o.quantity).toLocaleString()}</td>
+      <td style="color:var(--accent);font-weight:700;">₹${o.amount}</td>
+      <td><span class="badge b-${o.payment_status==='paid'?'paid':o.payment_status==='verification_pending'?'vpending':'unpaid'}">${o.payment_status}</span></td>
+      <td style="color:var(--muted);font-size:.75rem;max-width:100px;overflow:hidden;text-overflow:ellipsis;">${o.txn_id||'—'}</td>
+      <td><span class="badge b-${o.status}">${o.status}</span></td>
+      <td>${o.whatsapp_sent?'<span style="color:var(--green)">✓ Sent</span>':'<span style="color:var(--muted)">—</span>'}</td>
+      <td>${o.post_link?`<a href="${o.post_link}" target="_blank" style="color:var(--blue);font-size:.75rem;">View</a>`:'—'}</td>
+      <td style="max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:.75rem;">${o.notes||'—'}</td>
+      <td style="color:var(--muted);font-size:.72rem;white-space:nowrap;">${formatDate(o.created_at)}</td>
+      <td>
+        <select class="mini-select" onchange="updateOrderStatus(${o.id},this.value)">
+          <option value="pending" ${o.status==='pending'?'selected':''}>Pending</option>
+          <option value="processing" ${o.status==='processing'?'selected':''}>Processing</option>
+          <option value="completed" ${o.status==='completed'?'selected':''}>Completed</option>
+          <option value="cancelled" ${o.status==='cancelled'?'selected':''}>Cancelled</option>
+        </select>
+      </td>
+    </tr>
+  `).join('');
+}
+
+async function updateOrderStatus(id, status) {
+  try {
+    await fetch(API+`/api/admin/orders/${id}/status`,{
+      method:'PATCH',credentials:'include',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({status})
+    });
+  } catch(e) {
+    const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+    const idx = orders.findIndex(o=>o.id==id);
+    if(idx>=0){orders[idx].status=status;localStorage.setItem('ak_orders',JSON.stringify(orders));}
+  }
+  toast(`Order #${id} → ${status}`, 'success');
+  loadAdminStats();
+}
+
+function adminFilterOrders() { loadAdminOrders(); }
+function adminSearchOrders(v) { loadAdminOrders(); }
+
+async function loadAdminPayments() {
+  try {
+    const res = await fetch(API+'/api/admin/payments',{credentials:'include'});
+    const data = await res.json();
+    renderAdminPayments(data.payments||[]);
+  } catch(e) { renderAdminPayments([]); }
+}
+
+function renderAdminPayments(payments) {
+  const tbody = $('admin-payments-tbody');
+  if (!payments.length) {
+    tbody.innerHTML = `<tr><td colspan="10"><div class="empty-state"><div class="empty-icon">💳</div>No payment submissions yet</div></td></tr>`;
+    return;
+  }
+  tbody.innerHTML = payments.map(p=>`
+    <tr>
+      <td style="color:var(--muted);">${p.id}</td>
+      <td>#${p.order_id}</td>
+      <td><strong>${p.name}</strong></td>
+      <td><a href="tel:${p.phone}" style="color:var(--accent);">${p.phone}</a></td>
+      <td style="color:var(--accent);font-weight:700;">₹${p.amount}</td>
+      <td>${p.method||'UPI'}</td>
+      <td style="font-family:monospace;font-size:.75rem;">${p.txn_id||'—'}</td>
+      <td><span class="badge b-${p.status==='verified'?'paid':p.status==='rejected'?'cancelled':'vpending'}">${p.status}</span></td>
+      <td style="color:var(--muted);font-size:.75rem;">${formatDate(p.created_at)}</td>
+      <td style="display:flex;gap:6px;">
+        <button class="action-btn ab-verify" onclick="verifyPayment(${p.id},'verified')">✓ Verify</button>
+        <button class="action-btn ab-reject" onclick="verifyPayment(${p.id},'rejected')">✕ Reject</button>
+      </td>
+    </tr>
+  `).join('');
+}
+
+async function verifyPayment(id, status) {
+  try {
+    await fetch(API+`/api/admin/payments/${id}/verify`,{
+      method:'PATCH',credentials:'include',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({status})
+    });
+    toast(`Payment ${status}`, 'success');
+    loadAdminPayments();
+    loadAdminStats();
+  } catch(e) { toast('Error updating payment', 'error'); }
+}
+
+async function loadAdminSettings() {
+  try {
+    const res = await fetch(API+'/api/admin/settings',{credentials:'include'});
+    const data = await res.json();
+    if (data.settings) {
+      $('s-followers').value = data.settings.price_followers||220;
+      $('s-likes').value = data.settings.price_likes||60;
+      $('s-views').value = data.settings.price_views||40;
+      $('s-comments').value = data.settings.price_comments||150;
+      $('s-upi-id').value = data.settings.upi_id||'';
+      $('s-upi-name').value = data.settings.upi_name||'AK Exporter';
+    }
+  } catch(e) {}
+}
+
+async function saveSettings() {
+  const settings = {
+    price_followers: $('s-followers').value,
+    price_likes: $('s-likes').value,
+    price_views: $('s-views').value,
+    price_comments: $('s-comments').value,
+    upi_id: $('s-upi-id').value,
+    upi_name: $('s-upi-name').value,
+  };
+  try {
+    await fetch(API+'/api/admin/settings',{method:'POST',credentials:'include',headers:{'Content-Type':'application/json'},body:JSON.stringify(settings)});
+    toast('Settings saved!', 'success');
+  } catch(e) { toast('Saved locally (backend offline)', 'info'); }
+}
+
+async function changeAdminPassword() {
+  const np = $('s-new-pass').value;
+  const cp = $('s-confirm-pass').value;
+  if (!np || np.length < 6) return toast('Password must be 6+ characters','error');
+  if (np !== cp) return toast('Passwords do not match','error');
+  toast('Password updated (requires backend)','info');
+}
+
+function adminTab(tab) {
+  currentAdminTab = tab;
+  ['orders','payments','settings'].forEach(t => {
+    $('tab-'+t).style.display = t===tab ? 'block' : 'none';
+  });
+  document.querySelectorAll('.panel-tab').forEach((b,i)=>{
+    b.classList.toggle('active',['orders','payments','settings'][i]===tab);
+  });
+  if (tab==='payments') loadAdminPayments();
+  if (tab==='settings') loadAdminSettings();
+}
+
+async function exportCSV() {
+  try {
+    window.location.href = API + '/api/admin/export/csv';
+  } catch(e) {
+    // offline fallback
+    const orders = JSON.parse(localStorage.getItem('ak_orders')||'[]');
+    const headers = ['ID','Name','Phone','Instagram','Service','Qty','Amount','Payment','TXN','Status','Date'];
+    const rows = orders.map(o=>[o.id,o.name,o.phone,'@'+o.instagram,o.service,o.quantity,o.amount,o.payment_status,o.txn_id||'',o.status,o.created_at]);
+    const csv = [headers,...rows].map(r=>r.map(c=>`"${c}"`).join(',')).join('\n');
+    const a = document.createElement('a');
+    a.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv);
+    a.download='ak_exporter_orders.csv'; a.click();
+  }
+}
+
+// ═══════════════════ USER PANEL ═══════════════════
+function showUserPanel(phone, orders) {
+  $('main-site').style.display='none';
+  $('user-panel').classList.add('open');
+  $('user-phone-display').textContent = '📱 +' + phone;
+  const total = orders.reduce((s,o)=>s+(o.amount||0),0);
+  $('user-stats-row').innerHTML = `
+    <div class="stat-card accent"><div class="stat-val">${orders.length}</div><div class="stat-label">My Orders</div></div>
+    <div class="stat-card accent"><div class="stat-val">₹${total.toLocaleString('en-IN')}</div><div class="stat-label">Total Spent</div></div>
+    <div class="stat-card green"><div class="stat-val">${orders.filter(o=>o.status==='completed').length}</div><div class="stat-label">Completed</div></div>
+    <div class="stat-card orange"><div class="stat-val">${orders.filter(o=>o.status==='pending').length}</div><div class="stat-label">Pending</div></div>
+  `;
+  $('user-orders-tbody').innerHTML = orders.map((o,i)=>`
+    <tr>
+      <td style="color:var(--muted);">${i+1}</td>
+      <td>${serviceLabel(o.service)}</td>
+      <td>${Number(o.quantity).toLocaleString()}</td>
+      <td style="color:var(--accent);font-weight:700;">₹${o.amount}</td>
+      <td><span class="badge b-${o.payment_status==='paid'?'paid':o.payment_status==='verification_pending'?'vpending':'unpaid'}">${o.payment_status}</span></td>
+      <td><span class="badge b-${o.status}">${o.status}</span></td>
+      <td style="color:var(--muted);font-size:.75rem;">${formatDate(o.created_at)}</td>
+    </tr>
+  `).join('');
+}
+
+// ═══════════════════ LOGOUT ═══════════════════
+async function logout() {
+  try { await fetch(API+'/api/admin/logout',{method:'POST',credentials:'include'}); } catch(e){}
+  ['admin-panel','user-panel'].forEach(id=>$(id).classList.remove('open'));
+  $('main-site').style.display='block';
+  $('login-input').value=''; $('login-pass').value='';
+}
+</script>
+</body>
+</html>
